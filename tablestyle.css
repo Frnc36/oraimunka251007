@@ -1,0 +1,21 @@
+table, tr, td{
+    border: solid 1px black;
+    border-collapse: collapse;
+}
+
+.kek{
+    background-color: blue;
+}
+
+.green{
+    background-color: green;
+}
+
+#rot{
+    background-color: red;
+}
+
+#yellow{
+    background-color: yellow;
+}
+
