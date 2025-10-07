@@ -1,0 +1,101 @@
+#elso{
+    background-color: green;
+}
+
+#elso h1{
+    text-align: center;
+    color: white;
+}
+
+p{
+    color: black;
+}
+
+#anannasz{
+    float: left;
+    width: 100px;
+    height: auto;
+    padding-left: 10px;
+}
+
+table{
+    clear: both;
+    /*float: none;
+    float: unset;*/
+}
+
+
+table, td{ /*table td - nem mindegy*/
+    border: solid 2px black;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+#vidam{
+    background-image: url(kepek/smiley2.png);
+    background-position: center center; /*X és Y tengelyen igazítja középen*/
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+ul>li{
+    list-style-image: url(kepek/smiley2.png);
+    list-style-position: inside;
+
+}
+
+#listol{
+    /*list-style: none;*/
+    list-style-type: none;
+    /*list-style-position: ;*/
+}
+
+#format{
+    border: solid 1px gray;
+    text-align: justify;
+    margin-left: 50px;
+    margin-right: 50px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+#format h1{
+    text-align: left;
+    text-transform: uppercase;
+    text-transform: capitalize;
+    /*font-variant: small-caps; - kiskapitális*/
+}
+
+#format p{
+    text-indent: 50px;
+    letter-spacing: 2px;
+}
+
+#format a{
+    text-decoration: none;
+}
+
+#hh{
+    text-align: left;
+}
+
+#hh h2{
+    text-decoration: underline;
+}
+
+#hh h4{
+    font-style: italic;
+    font-style: oblique;
+}
+
+#hh p{
+    font-weight: bolder;
+}
+
+#paris img{
+    border-radius: 50%;
+    width: 300px;
+    height: 300px;
+    display: block;
+    margin: auto;
+}
